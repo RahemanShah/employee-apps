@@ -12,4 +12,7 @@ public interface EmployeeService {
     public List<Employee> getAllEmployee();
     public void deleteEmployee(Integer id);
     public Boolean isEmployeeExists(Integer id);
+
+    //cool
+    //ok boss
 }
